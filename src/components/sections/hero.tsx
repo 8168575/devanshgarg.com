@@ -13,9 +13,6 @@ export function Hero() {
       className="bg-[var(--background)] px-6 py-14 text-[var(--foreground)] sm:px-10 sm:py-16 lg:py-20"
     >
       <div className="mx-auto w-full max-w-4xl">
-        <p className="mb-5 text-sm font-medium uppercase tracking-[0.18em] text-[var(--accent)]">
-          {hero.eyebrow}
-        </p>
         <h1
           id="hero-heading"
           className="max-w-3xl text-5xl font-semibold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl"

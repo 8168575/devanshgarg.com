@@ -1,6 +1,5 @@
 export const homeContent = {
   hero: {
-    eyebrow: "Personal website",
     greeting: "Hi, I’m",
     name: "Devansh Garg",
     positioning:
