@@ -4,6 +4,7 @@ import { ArrowUpRight } from "lucide-react";
 import { navigationItems, sectionNavigationItems } from "@/lib/navigation";
 
 import { MobileMenu } from "./mobile-menu";
+import { ThemeToggle } from "./theme-toggle";
 
 export function SiteHeader() {
   const homeItem = navigationItems.find((item) => item.kind === "home");
@@ -13,7 +14,7 @@ export function SiteHeader() {
     <header className="border-b border-[var(--border)] bg-[var(--background)]">
       <a
         href="#main-content"
-        className="absolute left-4 top-4 z-20 -translate-y-[200%] rounded-md bg-[var(--accent)] px-4 py-2 text-sm font-medium text-white transition-transform focus-visible:translate-y-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)]"
+        className="absolute left-4 top-4 z-20 -translate-y-[200%] rounded-md bg-[var(--accent)] px-4 py-2 text-sm font-medium text-[var(--accent-foreground)] transition-transform focus-visible:translate-y-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)]"
       >
         Skip to content
       </a>
@@ -52,6 +53,7 @@ export function SiteHeader() {
               <ArrowUpRight aria-hidden="true" size={15} />
             </a>
           ) : null}
+          <ThemeToggle />
           <MobileMenu items={sectionNavigationItems} />
         </div>
       </div>

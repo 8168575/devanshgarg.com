@@ -11,7 +11,7 @@ export function Hero() {
     <section
       id="home"
       aria-labelledby="hero-heading"
-      className="bg-[var(--background)] px-6 py-14 text-[var(--foreground)] sm:px-10 sm:py-16 lg:py-20"
+      className="motion-fade-in bg-[var(--background)] px-6 py-14 text-[var(--foreground)] sm:px-10 sm:py-16 lg:py-20"
     >
       <div className="mx-auto w-full max-w-4xl">
         <h1
@@ -50,7 +50,7 @@ export function Hero() {
 
         <Link
           href="/#projects"
-          className="mt-8 inline-flex w-fit items-center gap-2 rounded-full bg-[var(--accent)] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[var(--foreground)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--accent)]"
+          className="mt-8 inline-flex w-fit items-center gap-2 rounded-full bg-[var(--accent)] px-5 py-3 text-sm font-semibold text-[var(--accent-foreground)] transition-colors hover:bg-[var(--foreground)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--accent)]"
         >
           {hero.projectsAction}
           <ArrowRight aria-hidden="true" size={16} />
