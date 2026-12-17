@@ -3,17 +3,49 @@
 :root {
   --background: #f7f9f8;
   --foreground: #14213d;
+  --muted: #55627a;
   --accent: #0f6b5c;
+  --surface: #edf3f0;
+  --border: #d8e3de;
+}
+
+[data-theme="dark"] {
+  --background: #0f1624;
+  --foreground: #e8ecf2;
+  --muted: #9aa6bc;
+  --accent: #4fb8a3;
+  --surface: #182335;
+  --border: #2b3a4f;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body), Arial, Helvetica, sans-serif;
 }
 
 * {
   box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading), Georgia, serif;
+}
+
+.font-heading {
+  font-family: var(--font-heading), Georgia, serif;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
 }
 
 .accounting-name {
@@ -22,4 +54,19 @@ body {
   text-decoration-style: double;
   text-decoration-thickness: 0.12em;
   text-underline-offset: 0.16em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
 }
