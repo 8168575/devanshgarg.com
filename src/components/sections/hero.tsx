@@ -1,4 +1,5 @@
-import { ArrowUpRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
+import Link from "next/link";
 
 import { homeContent } from "@/content/home";
 import { siteLinks } from "@/content/site";
@@ -46,6 +47,14 @@ export function Hero() {
             <ArrowUpRight aria-hidden="true" size={15} />
           </a>
         </nav>
+
+        <Link
+          href="/#projects"
+          className="mt-8 inline-flex w-fit items-center gap-2 rounded-full bg-[var(--accent)] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[var(--foreground)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--accent)]"
+        >
+          {hero.projectsAction}
+          <ArrowRight aria-hidden="true" size={16} />
+        </Link>
       </div>
     </section>
   );

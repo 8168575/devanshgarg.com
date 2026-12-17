@@ -28,6 +28,19 @@ export function SiteHeader() {
         ) : null}
 
         <div className="flex items-center gap-5">
+          {sectionNavigationItems.length > 0 ? (
+            <nav aria-label="Primary navigation" className="hidden items-center gap-5 md:flex">
+              {sectionNavigationItems.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="text-sm font-medium text-[var(--muted)] transition-colors hover:text-[var(--accent)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--accent)]"
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </nav>
+          ) : null}
           {linkedInItem ? (
             <a
               href={linkedInItem.href}
