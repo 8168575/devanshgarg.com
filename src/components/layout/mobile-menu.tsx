@@ -36,7 +36,6 @@ export function MobileMenu({ items }: MobileMenuProps) {
 
   function closeMenu() {
     setIsOpen(false);
-    requestAnimationFrame(() => buttonRef.current?.focus());
   }
 
   return (

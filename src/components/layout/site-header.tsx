@@ -13,7 +13,7 @@ export function SiteHeader() {
     <header className="border-b border-[var(--border)] bg-[var(--background)]">
       <a
         href="#main-content"
-        className="sr-only absolute left-4 top-4 z-20 rounded-md bg-[var(--accent)] px-4 py-2 text-sm font-medium text-white focus:not-sr-only focus:outline-2 focus:outline-offset-2 focus:outline-[var(--accent)]"
+        className="absolute left-4 top-4 z-20 -translate-y-[200%] rounded-md bg-[var(--accent)] px-4 py-2 text-sm font-medium text-white transition-transform focus-visible:translate-y-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)]"
       >
         Skip to content
       </a>

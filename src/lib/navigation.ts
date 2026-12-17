@@ -1,3 +1,5 @@
+import { siteLinks } from "@/content/site";
+
 export type NavigationItem = {
   label: string;
   href: string;
@@ -8,7 +10,7 @@ export const navigationItems: NavigationItem[] = [
   { label: "Home", href: "/", kind: "home" },
   {
     label: "LinkedIn",
-    href: "https://linkedin.com/in/devansh-garg-b48b40279",
+    href: siteLinks.linkedin,
     kind: "external",
   },
 ];

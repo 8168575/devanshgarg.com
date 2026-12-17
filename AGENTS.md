@@ -27,7 +27,8 @@ unnecessary complexity.
 ## 2. About me
 - Name: Devansh Garg
 - B.Tech, Computer Science (Full Stack Development), K.R. Mangalam University,
-  Sohna. Expected June 2027. CGPA 8.02/10.
+  Sohna. Expected June 2027.
+- Never show my CGPA on the website or in public files.
 - Technical interests: software and full-stack development, AI, financial technology.
 - Financial interests: equity research, financial statements, annual reports,
   valuation, accounting, macroeconomics, investment management.
