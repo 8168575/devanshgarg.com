@@ -1,19 +1,23 @@
 @import "tailwindcss";
 
 :root {
+  color-scheme: light;
   --background: #f7f9f8;
   --foreground: #14213d;
   --muted: #55627a;
   --accent: #0f6b5c;
+  --accent-foreground: #ffffff;
   --surface: #edf3f0;
   --border: #d8e3de;
 }
 
 [data-theme="dark"] {
+  color-scheme: dark;
   --background: #0f1624;
   --foreground: #e8ecf2;
   --muted: #9aa6bc;
   --accent: #4fb8a3;
+  --accent-foreground: #0f1624;
   --surface: #182335;
   --border: #2b3a4f;
 }
@@ -54,6 +58,40 @@ h4 {
   text-decoration-style: double;
   text-decoration-thickness: 0.12em;
   text-underline-offset: 0.16em;
+}
+
+.theme-icon-sun {
+  display: none;
+}
+
+.theme-icon-moon {
+  display: block;
+}
+
+[data-theme="dark"] .theme-icon-sun {
+  display: block;
+}
+
+[data-theme="dark"] .theme-icon-moon {
+  display: none;
+}
+
+@keyframes hero-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .motion-fade-in {
+    animation: hero-fade-in 500ms ease-out both;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

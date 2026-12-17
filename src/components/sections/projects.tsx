@@ -2,7 +2,7 @@ import { projects, type Project, type ProjectStatus } from "@/content/projects";
 
 const statusStyles: Record<ProjectStatus, string> = {
   Completed:
-    "border-[var(--accent)] bg-[var(--accent)] text-white",
+    "border-[var(--accent)] bg-[var(--accent)] text-[var(--accent-foreground)]",
   "In development":
     "border-[var(--accent)] bg-[var(--surface)] text-[var(--accent)]",
   Planned: "border-[var(--border)] bg-transparent text-[var(--muted)]",
