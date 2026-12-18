@@ -22,7 +22,7 @@ export function SiteHeader() {
         {homeItem ? (
           <Link
             href={homeItem.href}
-            className="font-heading text-lg font-semibold tracking-tight text-[var(--foreground)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--accent)]"
+            className="whitespace-nowrap font-heading text-lg font-semibold tracking-tight text-[var(--foreground)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--accent)]"
           >
             Devansh Garg
           </Link>
@@ -47,7 +47,7 @@ export function SiteHeader() {
               href={linkedInItem.href}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-1 text-sm font-medium text-[var(--muted)] transition-colors hover:text-[var(--accent)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--accent)]"
+              className="header-linkedin inline-flex items-center gap-1 text-sm font-medium text-[var(--muted)] transition-colors hover:text-[var(--accent)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--accent)]"
             >
               LinkedIn
               <ArrowUpRight aria-hidden="true" size={15} />
