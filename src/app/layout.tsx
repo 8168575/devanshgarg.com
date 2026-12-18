@@ -22,9 +22,27 @@ const ibmPlexSans = IBM_Plex_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.devanshgarg.com"),
   title: "Devansh Garg | Software Developer",
   description:
     "The personal website of Devansh Garg, a Computer Science student exploring software development, financial markets and analytical tools.",
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    url: "https://www.devanshgarg.com",
+    siteName: "devanshgarg.com",
+    title: "Devansh Garg | Software Developer",
+    description:
+      "The personal website of Devansh Garg, a Computer Science student exploring software development, financial markets and analytical tools.",
+  },
+  twitter: {
+    card: "summary",
+    title: "Devansh Garg | Software Developer",
+    description:
+      "The personal website of Devansh Garg, a Computer Science student exploring software development, financial markets and analytical tools.",
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
